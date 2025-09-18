@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Determinante</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>Hola {{ session.nombre }}</h2>
+    <p>Calcula el determinante de la siguiente matriz:</p>
+    <pre>{{ matriz }}</pre>
+    <form method="post">
+        {% for op in opciones %}
+        <input type="radio" name="respuesta" value="{{ op }}" required> {{ op }}<br>
+        {% endfor %}
+        <button type="submit">Enviar</button>
+    </form>
+
+    {% if mensaje %}
+        <h3>{{ mensaje }}</h3>
+    {% endif %}
+
+    <p>✅ Respuestas correctas hasta ahora: {{ contador }}</p>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ingreso - Quiz de Álgebra Lineal</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Quiz de Álgebra Lineal</h1>
+    <form method="post">
+        <label>Nombre del estudiante:</label>
+        <input type="text" name="nombre" required>
+        <button type="submit">Iniciar</button>
+    </form>
+</body>
+</html>
